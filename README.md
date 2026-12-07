@@ -1,26 +1,63 @@
-# AI Career Companion — Ready to Run
+# AI Career Companion 🚀
 
-## Start
-1. Extract this ZIP to a normal folder.
-2. Double-click `RUN_PROJECT.bat`.
-3. On first run, it creates a private `.venv`, installs dependencies and launches Streamlit.
-4. Open the local URL shown in the terminal (normally http://localhost:8501).
+A career guidance platform designed to help students analyze their resumes, identify skill gaps, prepare for interviews, and plan their career development.
 
-No editing of `app.py`, API key, or manual database setup is required.
+## 🌐 Live Demo
 
-## Modules
-- Resume Analyzer (PDF/TXT extraction, section checklist and heuristic feedback)
-- Skill Gap Analyzer (role-based keyword comparison)
-- Learning Roadmap (phased skills and portfolio project ideas)
-- Mock Interview (question practice and answer-structure feedback)
-- Cover Letter Generator (editable draft and TXT download)
-- Career Assistant (offline curated guidance)
-- Activity History (local SQLite log)
+[Open AI Career Companion](https://ai-career-companion-c9ovs3t4bhz7knabmpjmrc.streamlit.app/)
 
-## Requirements
-Windows 10/11, Python 3.10+ available as `python`, and internet access for first-time package installation.
+## ✨ Features
 
-## Important limitations
-This is a local internship prototype, not a connected generative-AI product. Resume scoring is a heuristic checklist, not an employer ATS score. Skill matching is keyword-based and does not assess proficiency. Mock-interview feedback checks writing cues, not technical correctness. Career Assistant uses curated offline guidance. No API key is required and no resume text is sent to an external AI service.
+- **Resume Analyzer:** Upload and analyze your resume.
+- **Skill Gap Analyzer:** Identify missing skills for your target role.
+- **Learning Roadmap:** Get a structured learning plan.
+- **Mock Interview:** Practice interview questions and receive feedback.
+- **Cover Letter Generator:** Create and download customized cover letters.
+- **Career Assistant:** Explore career guidance and recommendations.
+- **Activity History:** Track previous activities.
 
-The app creates `career_companion.db` in the project folder. Resume text is kept in the active app session, not stored in the activity database.
+## 🛠️ Tech Stack
+
+- Python
+- Streamlit
+- SQLite
+- PyPDF
+- HTML and CSS
+
+## ⚙️ Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/tyagirishit2006/AI-Career-Companion.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd AI-Career-Companion
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Run the application:
+
+   ```bash
+   streamlit run app.py
+   ```
+
+## 📌 Project Status
+
+Working prototype. Current analysis and recommendations use rule-based logic; real AI model integration is a planned enhancement.
+
+## 👨‍💻 Developer
+
+**Rishit Tyagi**
+
+B.Tech – Computer Science and Engineering (AI & ML)
+
+GitHub: [@tyagirishit2006](https://github.com/tyagirishit2006)
