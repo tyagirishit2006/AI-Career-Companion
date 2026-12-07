@@ -1,0 +1,34 @@
+AARAV SHARMA
+Computer Science Student | Artificial Intelligence & Machine Learning
+sample@example.com | +91-00000-00000 | linkedin.com/in/sample-profile | github.com/sample-user
+
+PROFESSIONAL SUMMARY
+Motivated B.Tech Computer Science student with a foundation in Python, data structures, databases and machine learning. Interested in building practical software solutions and learning emerging technologies.
+
+EDUCATION
+Bachelor of Technology – Computer Science and Engineering (AI & ML)
+Example Institute of Technology | 2024–2028
+Relevant coursework: Python, Data Structures, DBMS, Machine Learning, Computer Networks
+
+TECHNICAL SKILLS
+Languages: Python, C, SQL
+Libraries: Pandas, NumPy, Scikit-learn
+Tools: Git, GitHub, VS Code, Jupyter Notebook
+Concepts: OOP, DBMS, data preprocessing, supervised learning, model evaluation
+
+PROJECTS
+Smart Attendance System using Face Recognition | Python, Flask, OpenCV, SQLite
+- Developed a prototype attendance application using a face-recognition workflow.
+- Used Flask for application routes and SQLite for student and attendance records.
+- Tested registration and attendance flows.
+
+EXPERIENCE
+Academic Project Contributor | University Projects | 2025–Present
+- Collaborated with classmates on programming assignments.
+- Practiced debugging, version control and project documentation.
+
+CERTIFICATIONS & LEARNING
+- Python programming fundamentals – Online coursework
+- Introduction to Machine Learning – Online coursework
+
+TEST DATA ONLY — Fictional sample resume. Replace all details before applying for jobs.
